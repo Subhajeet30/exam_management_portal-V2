@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ExamFlow — Examination Management Portal (EMP V2)
 
 A local-first Examination Management Portal built to the supplied V2 specification. The application has three roles (Admin, Examiner and Student), a Flask JSON API, a Vue 3 frontend, Bootstrap styling, SQLite persistence, Redis caching and Celery background jobs.
@@ -214,3 +215,6 @@ AI/LLM declaration: adapt this statement to your institution's required form and
 ## 13. Viva preparation
 
 Run `python scripts/verify_project.py` for dependency-free syntax/schema checks. Start with `docs/VIVA_GUIDE.md`. Be prepared to explain the request lifecycle, session authentication, role-based authorization, SQLite transactions, database relationships, Redis caching, Celery worker/beat distinction, scheduled jobs, and why booking uses a transaction.
+=======
+# exam_management_portal-V2
+>>>>>>> eee92c187989ae6ee1e24fde9b2d327f4a73344f
