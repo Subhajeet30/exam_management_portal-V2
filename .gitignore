@@ -1,0 +1,28 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Database and generated files
+instance/
+*.db
+*.sqlite
+*.sqlite3
+exports/
+
+# Node.js
+node_modules/
+dist/
+.npm/
+
+# IDE and OS
+.vscode/
+.DS_Store
+Thumbs.db
